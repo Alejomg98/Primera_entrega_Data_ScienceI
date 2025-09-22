@@ -1,0 +1,9 @@
+#!/bin/sh
+'''exec' "/Users/alejomartin/Data Science 1 Coder House/Trabajo final Data Science I/Primera Entrega/venv/bin/python" "$0" "$@"
+' '''
+import sys
+from fontTools.subset import main
+if __name__ == '__main__':
+    if sys.argv[0].endswith('.exe'):
+        sys.argv[0] = sys.argv[0][:-4]
+    sys.exit(main())
